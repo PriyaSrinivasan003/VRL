@@ -64,7 +64,7 @@ iframe { border: 0; width: 100%; height: 100%; display: block; }
 .facts { display: grid; grid-template-columns: repeat(4, 1fr); gap: 28px; margin: 0; }
 .facts dt { color: var(--yellow); font-size: 34px; font-weight: 700; line-height: 1.2; }
 .facts dd { margin: 6px 0 0; }
-.range { display: grid; grid-template-columns: repeat(3, 1fr); gap: 36px 28px; margin-top: 32px; }
+.range { display: grid; grid-template-columns: repeat(4, 1fr); gap: 36px 28px; margin-top: 32px; }
 .range a { display: block; text-align: center; color: var(--ink); font-size: 18px; font-weight: 500; }
 .range a:hover { color: var(--red); }
 .range img { width: 100%; height: 230px; object-fit: contain; margin-bottom: 14px; }
@@ -125,7 +125,7 @@ iframe { border: 0; width: 100%; height: 100%; display: block; }
   .nav { display: none; position: absolute; z-index: 5; inset: 100% 0 auto; flex-direction: column; gap: 0; background: #fff; border-block: 1px solid var(--line); padding: 8px 20px; }
   .nav.open { display: flex; }
   .nav a { padding-block: 13px; }
-  .facts { grid-template-columns: 1fr 1fr; }
+  .facts, .range { grid-template-columns: 1fr 1fr; }
   .footer-in { grid-template-columns: 1fr 1fr; }
 }
 
@@ -135,7 +135,7 @@ iframe { border: 0; width: 100%; height: 100%; display: block; }
   .header-in { padding-block: 16px; }
   .logo img { width: 140px; }
   .about, .contact { grid-template-columns: 1fr; gap: 28px; }
-  .range { grid-template-columns: 1fr 1fr; gap: 28px 16px; }
+  .range { gap: 28px 16px; }
   .range img { height: 140px; }
   .range a { font-size: 16px; }
   .gallery { grid-template-columns: 1fr; gap: 44px; }
